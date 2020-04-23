@@ -12,4 +12,4 @@
 
 # 加入志愿者团队
 
-[派特心理：招募心理咨询语料标注志愿者](https://zhuanlan.zhihu.com/p/116508541)
+[派特心理：招募心理咨询语料标注志愿者](https://github.com/chatopera/efaqa-corpus-zh/wiki)
