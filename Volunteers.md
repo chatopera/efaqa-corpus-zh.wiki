@@ -5,7 +5,7 @@
 
 | 名字 | 邮箱 |
 | --- | --- |
-| 陈怡, Christy Chan | cuiyichen95@gmail.com |
+| 陈怡, Christy Chan | N/A |
 
 
 【注】非全部志愿者，以上为经过同意后公开的信息。
